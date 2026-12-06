@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Build a browser tool using Python's standard library; no network required."""
+from catalogue import combined, COLLECTIONS, collection_url
+from tour import tour, sitemap
 from html import escape
 import json
 from pathlib import Path
@@ -51,6 +53,17 @@ def build(root=ROOT):
     with tempfile.TemporaryDirectory(prefix="coolcode-tool-") as temporary:
         stage = Path(temporary) / "site"
         shutil.copytree(web, stage)
+        data = json.loads((web/'data.json').read_text())
+        picks = json.loads((web/'picks.json').read_text())
+        records = combined(data, picks)
+        if data['count'] != len(records):
+            raise ValueError('Refresh the catalogue before building')
+        directory = dict(retrieved=data['retrieved'], records=records, stories=picks['stories'],
+                         reviewed=picks['reviewed'], collections={v:collection_url(k) for k,v in COLLECTIONS.items()})
+        (stage/'directory.json').write_text(json.dumps(directory,ensure_ascii=False,separators=(',',':')))
+        (stage/'then').mkdir()
+        (stage/'then/index.html').write_text(tour(picks))
+        (stage/'sitemap.xml').write_text(sitemap())
         index = stage / "index.html"
         page = index.read_text(encoding="utf-8")
         for token, key in {"TITLE": "title", "DESCRIPTION": "description", "TOOL_ID": "id", "SOURCE_URL": "source"}.items():

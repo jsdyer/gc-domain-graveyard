@@ -1,0 +1,394 @@
+{
+  "reviewed": "2026-12-06",
+  "stories": [
+    {
+      "id": "portal",
+      "title": "Canada’s front door in 1998",
+      "note": "What could you do online before Canada.ca? Compare the old government homepage in four years. Look for the language choices, search box and routes to everyday services.",
+      "sources": [
+        {
+          "label": "Government of Canada portal",
+          "original": "http://www.canada.gc.ca",
+          "copies": [
+            {
+              "date": "1998-12-12",
+              "url": "https://web.archive.org/web/19981212023520/http://www.canada.gc.ca:80/",
+              "requested": "1998"
+            },
+            {
+              "date": "2002-01-24",
+              "url": "https://web.archive.org/web/20020124152842/http://canada.gc.ca:80/",
+              "requested": "2001"
+            },
+            {
+              "date": "2008-12-29",
+              "url": "https://web.archive.org/web/20081229100230/http://canada.gc.ca/",
+              "requested": "2008"
+            },
+            {
+              "date": "2012-12-27",
+              "url": "https://web.archive.org/web/20121227185840/http://www.canada.gc.ca/",
+              "requested": "2012"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Vancouver 2010, before and during the Games",
+      "note": "Open the Olympic site in 2008, during the Games in February 2010 and on March 1. Try finding the schedule or medal results in each copy. Whistler has its own archive trail.",
+      "sources": [
+        {
+          "label": "Vancouver 2010",
+          "original": "http://www.vancouver2010.com/",
+          "copies": [
+            {
+              "date": "2008-08-08",
+              "url": "https://web.archive.org/web/20080808141257/http://www.vancouver2010.com/",
+              "requested": "2007"
+            },
+            {
+              "date": "2010-02-19",
+              "url": "https://web.archive.org/web/20100219204719/http://www.vancouver2010.com/",
+              "requested": "20100219"
+            },
+            {
+              "date": "2010-03-01",
+              "url": "https://web.archive.org/web/20100301181610/http://www.vancouver2010.com/",
+              "requested": "20100301"
+            }
+          ]
+        },
+        {
+          "label": "Whistler 2010",
+          "original": "http://www.whistler2010.com/",
+          "copies": [
+            {
+              "date": "2011-02-08",
+              "url": "https://web.archive.org/web/20110208031650/http://whistler2010.com/",
+              "requested": "20100219"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tax",
+      "title": "When tax and customs shared a name",
+      "note": "An old tax guide might point to CCRA. Compare the Canada Customs and Revenue Agency address with the shorter Canada Revenue Agency address. Notice how both languages fit in the hostnames.",
+      "sources": [
+        {
+          "label": "Canada Customs and Revenue Agency",
+          "original": "http://www.ccra-adrc.gc.ca",
+          "copies": [
+            {
+              "date": "2003-01-28",
+              "url": "https://web.archive.org/web/20030128163818/http://www.ccra-adrc.gc.ca:80/",
+              "requested": "2002"
+            },
+            {
+              "date": "2004-01-13",
+              "url": "https://web.archive.org/web/20040113071114/http://www.ccra-adrc.gc.ca:80/",
+              "requested": "2003"
+            }
+          ]
+        },
+        {
+          "label": "Canada Revenue Agency",
+          "original": "http://www.cra-arc.gc.ca",
+          "copies": [
+            {
+              "date": "2006-01-01",
+              "url": "https://web.archive.org/web/20060101020251/http://www.cra-arc.gc.ca:80/",
+              "requested": "2005"
+            },
+            {
+              "date": "2012-01-01",
+              "url": "https://web.archive.org/web/20120101213111/http://www.cra-arc.gc.ca:80/",
+              "requested": "2011"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passport",
+      "title": "Passports and immigration before Canada.ca",
+      "note": "Where would you have looked for a passport office or an immigration form? Compare the separate sites. Fees, forms and eligibility in archived copies can be obsolete.",
+      "sources": [
+        {
+          "label": "Passport Canada",
+          "original": "http://www.passportcanada.gc.ca",
+          "copies": [
+            {
+              "date": "2010-02-08",
+              "url": "https://web.archive.org/web/20100208210524/http://www.passportcanada.gc.ca:80/",
+              "requested": "2009"
+            },
+            {
+              "date": "2012-12-30",
+              "url": "https://web.archive.org/web/20121230143946/http://www.passportcanada.gc.ca:80/",
+              "requested": "2012"
+            }
+          ]
+        },
+        {
+          "label": "Citizenship and Immigration Canada",
+          "original": "http://cic.gc.ca/",
+          "copies": [
+            {
+              "date": "2006-12-31",
+              "url": "https://web.archive.org/web/20061231232019/http://www.cic.gc.ca:80/",
+              "requested": "2006"
+            },
+            {
+              "date": "2014-01-01",
+              "url": "https://web.archive.org/web/20140101093649/http://www.cic.gc.ca:80/",
+              "requested": "2013"
+            }
+          ]
+        },
+        {
+          "label": "Service Canada",
+          "original": "http://servicecanada.gc.ca/",
+          "copies": [
+            {
+              "date": "2011-12-31",
+              "url": "https://web.archive.org/web/20111231090814/http://www.servicecanada.gc.ca:80/",
+              "requested": "2011"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pm",
+      "title": "One address, different prime ministers",
+      "note": "Compare the Prime Minister’s homepage in 2000, 2005 and 2012. Look for the name in office and which announcements led each page.",
+      "sources": [
+        {
+          "label": "Prime Minister of Canada",
+          "original": "http://pm.gc.ca/",
+          "copies": [
+            {
+              "date": "2000-03-01",
+              "url": "https://web.archive.org/web/20000301174733/http://pm.gc.ca:80/",
+              "requested": "1999"
+            },
+            {
+              "date": "2005-12-31",
+              "url": "https://web.archive.org/web/20051231220636/http://www.pm.gc.ca:80/",
+              "requested": "2005"
+            },
+            {
+              "date": "2012-12-28",
+              "url": "https://web.archive.org/web/20121228194038/http://www.pm.gc.ca:80/",
+              "requested": "2012"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "statistics",
+      "title": "Statistics Canada had a shorter address",
+      "note": "An older citation may send you to statcan.ca. Try the same task there and at statcan.gc.ca. Can you find a census table from the homepage?",
+      "sources": [
+        {
+          "label": "Statistics Canada at statcan.ca",
+          "original": "http://www.statcan.ca",
+          "copies": [
+            {
+              "date": "2001-01-18",
+              "url": "https://web.archive.org/web/20010118212000/http://www.statcan.ca:80/",
+              "requested": "2000"
+            },
+            {
+              "date": "2008-01-03",
+              "url": "https://web.archive.org/web/20080103151240/http://www.statcan.ca:80/",
+              "requested": "2007"
+            }
+          ]
+        },
+        {
+          "label": "Statistics Canada at statcan.gc.ca",
+          "original": "http://www.statcan.gc.ca",
+          "copies": [
+            {
+              "date": "2011-01-01",
+              "url": "https://web.archive.org/web/20110101125845/http://www.statcan.gc.ca/",
+              "requested": "2010"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inquiries",
+      "title": "Where do inquiry websites go?",
+      "note": "Start with the Nova Scotia mass casualty inquiry, the public order emergency or foreign interference. The archive dates tell you when a page was saved. Check the report itself for its publication date.",
+      "sources": [
+        {
+          "label": "Mass Casualty Commission",
+          "original": "https://masscasualtycommission.ca/",
+          "copies": [
+            {
+              "date": "2023-03-30",
+              "url": "https://web.archive.org/web/20230330232055/https://masscasualtycommission.ca/",
+              "requested": "20230330"
+            }
+          ]
+        },
+        {
+          "label": "Public Order Emergency Commission",
+          "original": "https://publicorderemergencycommission.ca/",
+          "copies": [
+            {
+              "date": "2023-02-17",
+              "url": "https://web.archive.org/web/20230217211326/https://publicorderemergencycommission.ca/",
+              "requested": "20230217"
+            }
+          ]
+        },
+        {
+          "label": "Foreign Interference Commission",
+          "original": "https://foreigninterferencecommission.ca/",
+          "copies": [
+            {
+              "date": "2025-01-29",
+              "url": "https://web.archive.org/web/20250129020345/https://foreigninterferencecommission.ca/",
+              "requested": "20250128"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reconciliation",
+      "title": "Find the Truth and Reconciliation Commission",
+      "note": "Start with the commission’s own address. Then choose the wider Truth and Reconciliation collection to find other organizations and reporting. Some material discusses residential school abuse.",
+      "sources": [
+        {
+          "label": "Truth and Reconciliation Commission",
+          "original": "http://www.trc.ca/",
+          "copies": [
+            {
+              "date": "2019-01-09",
+              "url": "https://web.archive.org/web/20190109103234/http://www.trc.ca/",
+              "requested": "2014"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "budget",
+      "title": "Finding an older federal budget",
+      "note": "Compare the federal budget portal in 2010 and 2016. Check which budget year each page actually offers. January’s homepage can still point to the previous year.",
+      "sources": [
+        {
+          "label": "Federal budget",
+          "original": "http://budget.gc.ca/",
+          "copies": [
+            {
+              "date": "2010-02-09",
+              "url": "https://web.archive.org/web/20100209083626/http://www.budget.gc.ca:80/",
+              "requested": "2009"
+            },
+            {
+              "date": "2016-01-11",
+              "url": "https://web.archive.org/web/20160111181847/http://www.budget.gc.ca/",
+              "requested": "2015"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "departments",
+      "title": "Short addresses on old government publications",
+      "note": "Try the initials on a printed citation. IC led to Industry Canada, EC to Environment Canada and AGR to Agriculture and Agri-Food Canada. Look at how the departments described their work.",
+      "sources": [
+        {
+          "label": "Industry Canada",
+          "original": "http://www.ic.gc.ca",
+          "copies": [
+            {
+              "date": "2002-03-28",
+              "url": "https://web.archive.org/web/20020328084729/http://www.ic.gc.ca:80/",
+              "requested": "2001"
+            },
+            {
+              "date": "2014-03-27",
+              "url": "https://web.archive.org/web/20140327035118/https://www.ic.gc.ca/",
+              "requested": "2013"
+            }
+          ]
+        },
+        {
+          "label": "Environment Canada",
+          "original": "http://ec.gc.ca/",
+          "copies": [
+            {
+              "date": "2013-01-01",
+              "url": "https://web.archive.org/web/20130101131318/http://www.ec.gc.ca/",
+              "requested": "2012"
+            }
+          ]
+        },
+        {
+          "label": "Agriculture and Agri-Food Canada",
+          "original": "http://www.agr.gc.ca",
+          "copies": [
+            {
+              "date": "2002-11-28",
+              "url": "https://web.archive.org/web/20021128200035/http://www.agr.gc.ca:80/",
+              "requested": "2002"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "library",
+      "title": "The web archive has a web history too",
+      "note": "Try finding the national collection catalogue through the old collectionscanada.gc.ca address. Then follow the library’s present-day archive index to see how it describes the same site.",
+      "sources": [
+        {
+          "label": "Library and Archives Canada",
+          "original": "http://collectionscanada.gc.ca/",
+          "copies": [
+            {
+              "date": "2010-12-27",
+              "url": "https://web.archive.org/web/20101227142624/http://www.collectionscanada.gc.ca/",
+              "requested": "2010"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "library": {
+    "https://g7.canada.ca": {
+      "url": "https://webarchiveweb.wayback.bac-lac.canada.ca/web/20251001173211/https://g7.canada.ca",
+      "date": "2025-10-01"
+    },
+    "http://www.vancouver2010.com/": {
+      "url": "https://webarchiveweb.wayback.bac-lac.canada.ca/web/20100219204719/http://www.vancouver2010.com/",
+      "date": "2010-02-19"
+    },
+    "http://contrelesolympiquesde2010.anarkhia.org/": {
+      "url": "https://webarchiveweb.wayback.bac-lac.canada.ca/web/20100216211832/http://contrelesolympiquesde2010.anarkhia.org/",
+      "date": "2010-02-16"
+    },
+    "http://www.2010legaciesnow.com/": {
+      "url": "https://webarchiveweb.wayback.bac-lac.canada.ca/web/20100212213953/http://www.2010legaciesnow.com/",
+      "date": "2010-02-12"
+    },
+    "http://www.fourhostfirstnations.com/": {
+      "url": "https://webarchiveweb.wayback.bac-lac.canada.ca/web/20100212214126/http://www.fourhostfirstnations.com/",
+      "date": "2010-02-12"
+    }
+  }
+}

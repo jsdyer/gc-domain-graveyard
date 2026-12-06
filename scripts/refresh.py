@@ -1,10 +1,12 @@
-"""Index LAC's featured historic resources and group exact-URL CDX captures by year."""
+"""Collect LAC catalogues, featured copies and yearly CDX captures."""
+from catalogue import COLLECTIONS, collection_url, parse_collection, write_data
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
+import time
 from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, build_opener, HTTPRedirectHandler, urlopen
 from urllib.error import HTTPError, URLError
@@ -45,8 +47,20 @@ class Highlights(HTMLParser):
             self.href=None
 
 def fetch(url):
-    with urlopen(Request(url,headers={'User-Agent':'CoolCode historical web researcher'}),timeout=30) as r:
-        return r.read()
+    request=Request(url,headers={'User-Agent':'CoolCode historical web researcher'})
+    library=url.startswith(CATALOG)
+    for attempt in range(2):
+        try:
+            with urlopen(request,timeout=60 if library else 30) as r:
+                return r.read()
+        except OSError as exc:
+            if attempt or not library: raise
+            delay='5'
+            if isinstance(exc,HTTPError):
+                if exc.code not in (429,500,502,503,504): raise
+                delay=exc.headers.get('Retry-After','10')
+                if not delay.isdigit() or int(delay)>45: raise
+            time.sleep(int(delay))
 
 class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self,*args): return None
@@ -70,11 +84,19 @@ def published_status(row):
     else:label='Check inconclusive'
     return {'label':label,'code':code}
 
+def collect_lists(old):
+    lists={}
+    for key in COLLECTIONS:
+        prior=old.get('collections',{}).get(key,[])
+        lists[key]=parse_collection(fetch(collection_url(key)).decode('utf-8'),len(prior))
+    return lists
+
 def main():
     old=json.loads(DATA.read_text()) if DATA.exists() else {}
     oldrows={r['original']:r for r in old.get('records',[])}
     parser=Highlights();parser.feed(fetch(CATALOG).decode('utf-8'))
     if len(parser.records)<6: raise ValueError('LAC highlighted collection changed format')
+    lists=collect_lists(old)
     today=datetime.now(timezone.utc).date().isoformat()
     def enrich(row):
         address=API+urlencode({'url':row['original'],'output':'json','filter':'statuscode:200','collapse':'timestamp:4',
@@ -96,6 +118,7 @@ def main():
     with ThreadPoolExecutor(4) as pool:records=list(pool.map(enrich,parser.records))
     if not any(r['years'] for r in records):raise ValueError('No validated capture history')
     result={'retrieved':today,'source':CATALOG,'count':len(records),'captures':sum(len(r['years']) for r in records),'records':records}
-    target=DATA.with_suffix('.tmp');target.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');target.replace(DATA)
+    result['collections']=lists
+    write_data(DATA,result,json.loads((DATA.parent/'picks.json').read_text()))
     print(result['count'],result['captures'])
 if __name__=='__main__':main()

@@ -1,7 +1,45 @@
-<!doctype html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{{DESCRIPTION}}"><title>Archived Canadian Government Website Finder · CoolCode</title><link rel="stylesheet" href="./style.css"><script src="./app.mjs" type="module"></script><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
+<!doctype html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{DESCRIPTION}}"><title>Archived Canadian Government Website Finder · CoolCode</title>
+<link rel="stylesheet" href="./style.css"><script src="./app.mjs?v=2" type="module"></script><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
 <link rel="canonical" href="https://coolcode.ca/gc-domain-graveyard/">
-</head><body data-tool-id="{{TOOL_ID}}"><a href="#main" class="skip">Skip to results</a><header><nav><a href="https://coolcode.ca/">← CoolCode</a><a href="{{SOURCE_URL}}">Source &amp; guide ↗</a></nav><div class="head"><small>Canada · Web archives</small><h1>{{TITLE}}</h1><p>Look up a retired program or commission, see its original web address, and open the version preserved in an archive.</p></div></header><main id="main"><p id="status" class="status" role="status">Loading published records…</p><div class="controls"><label>Search the archive<input id="q" type="search" placeholder="Try wheat, sockeye or a hostname"></label><label>Collection<select id="group"><option value="">All collections</option><option>Defunct resources</option><option>Commission records</option></select></label><label>Present-day check<select id="state"><option value="">All responses</option></select></label></div>
-<section class="sheet"><div class="row"><h2>Preserved addresses</h2><button id="csv">Download results (.csv)</button></div><p id="summary" aria-live="polite"></p><div id="cards" class="grid"></div></section>
-<section class="sheet"><h2>Reading the timeline</h2><p>Library and Archives Canada selects a particular page to preserve. Beneath it, each year links to one Internet Archive capture of the original URL, recorded on or before the featured capture. The two archives have different collections. Gaps can reflect capture coverage.</p><p>For government-controlled addresses we also check the original path over HTTPS. A response or redirect records how that URL responded at the check. “Archive only” marks former addresses outside the government namespaces we check. Some historical commission reports share a host and have separate paths.</p><a href="https://webarchiveweb.bac-lac.canada.ca/">Library and Archives Canada web collections ↗</a></section>
-<noscript>Enable JavaScript to compare the records. The source and guide are available above.</noscript></main><footer><p><a href="https://coolcode.ca/report/?tool=gc-domain-graveyard" referrerpolicy="no-referrer">Report an issue</a></p></footer>
+</head><body data-tool-id="{{TOOL_ID}}">
+<a href="#main" class="skip">Skip to search</a>
+<header><nav><a href="https://coolcode.ca/">← CoolCode</a><a href="{{SOURCE_URL}}">Source &amp; guide ↗</a></nav>
+<div class="head"><small>Canada · Web archives</small><h1>{{TITLE}}</h1>
+<p>Found a dead link in an old report? Look up the name or address and visit a saved copy. Some of these sites moved, and others are still online.</p>
+<p class="fine">Search stays in this tab. The address bar and browser history reflect your filters. Archive links open external sites.</p>
+</div></header>
+<main id="main">
+<section class="visits" aria-labelledby="visits-title">
+<div class="row"><h2 id="visits-title">Visit an earlier web</h2><a href="./then/">All dated visits →</a></div>
+<div class="postmarks">
+<a href="./then/#portal"><small>December 1998</small><strong>Canada’s front door</strong>Compare four versions of the federal homepage.</a>
+<a href="./then/#tax"><small>January 2003</small><strong>Before the CRA</strong>Trace the extra C in the old tax agency address.</a>
+<a href="./then/#games"><small>February 2010</small><strong>Vancouver 2010</strong>Open the Olympic site during the Games.</a>
+</div></section>
+<p id="status" class="status" role="status">Loading published records…</p>
+<div class="controls" id="search">
+<label>Find an old address<input id="q" type="search" maxlength="220" placeholder="Try passport, Gomery, Wheat Board or a URL"></label>
+<label>Collection<select id="group"><option value="">All collections</option></select></label>
+<label>Archive links<select id="dated"><option value="">All addresses</option><option value="yes">Dated copies available</option><option value="calendar">Calendars only</option></select></label>
+<label>Language listed<select id="lang"><option value="">All languages</option></select></label>
+<label>Present-day check<select id="state"><option value="">All responses</option></select></label>
+<label>Guided visit<select id="story"><option value="">All subjects</option></select></label>
+<div class="quick links"><button id="clear" type="button">Clear filters</button><span>Try</span><a href="?q=passport#search">Passports</a><a href="?q=Gomery#search">Sponsorship inquiry</a><a href="?q=masscasualtycommission.ca#search">Nova Scotia inquiry</a><a href="?q=Wheat+Board#search">Wheat Board</a><a href="?dated=yes#search">All dated copies</a></div>
+</div>
+<section class="sheet"><div class="row"><h2>Preserved addresses</h2><button id="csv" disabled>Download results (.csv)</button></div>
+<p id="summary" aria-live="polite"></p>
+<p class="fine">A date opens a particular copy. A calendar lets you choose a date at the archive. If one archive is busy or a page is missing, try the other calendar. Images and links can be incomplete. Use current official pages for services and never enter personal details in a replay.</p>
+<div id="cards" class="grid"></div><button id="more" hidden>Show more addresses</button></section>
+<section class="sheet"><h2>What did the archives save?</h2>
+<p>Library and Archives Canada lists addresses in five collections. Some belong to governments. Others belong to communities, publishers and organizations documenting the same events. We count each distinct address once. One hostname can hold many separate inquiry reports.</p>
+<ul id="collections"></ul>
+<p>The calendars link to the listed address at Library and Archives Canada and the Internet Archive. A calendar link can have no playable copy. A dated visit uses a particular index record, which can lead to a nearby version of the address. A capture date tells you when the archive saved a page. It cannot tell you when a website closed or who owns the domain today.</p>
+<p>For the original set of library highlights, the extra timeline lists one successful Internet Archive index entry per year up to the featured library copy. If the index cannot be reached, we keep the earlier dates and show when we checked them.</p>
+<h3>What does the response mean?</h3>
+<p>For selected library highlights on gc.ca or canada.ca subdomains, we request only the headers of the original HTTPS path. A redirect records one response. A responding site may have changed completely. “Archive only” marks highlights outside those namespaces. “No live check” means we only list archive links.</p>
+<a href="https://webarchiveweb.bac-lac.canada.ca/">Library and Archives Canada web collections ↗</a> · <a href="https://coolcode.ca/ghostlinks/old-web/">Explore the early web in Ghost Links</a></section>
+<noscript>Search requires JavaScript. <a href="./then/">Read the dated visits and open the archived pages directly.</a></noscript>
+</main><footer><p>By Jeffrey Dyer · <a href="https://coolcode.ca/report/?tool=gc-domain-graveyard" referrerpolicy="no-referrer">Report an issue</a></p></footer>
 </body></html>

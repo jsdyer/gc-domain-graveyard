@@ -1,14 +1,22 @@
 {
   "id": "gc-domain-graveyard",
   "title": "GC Domain Graveyard",
-  "description": "Recover a Canadian public website from an old name or address and open a dated archival copy.",
+  "description": "Find old Canadian government websites, commissions and Vancouver 2010 pages. Open a dated copy or search two archives by name or address.",
   "category": "media",
   "tags": [
     "Canada",
     "archived websites",
     "Library and Archives Canada",
     "Wayback",
-    "web history"
+    "web history",
+    "1998 Canada homepage",
+    "Vancouver Olympics",
+    "Passport Canada",
+    "CRA",
+    "public inquiries",
+    "old government domains",
+    "Truth and Reconciliation",
+    "COVID-19 archives"
   ],
   "icon": "archive-x",
   "url": "/gc-domain-graveyard/",
@@ -17,7 +25,7 @@
   "access": "browser",
   "data_info": {
     "mode": "snapshot",
-    "detail": "Library and Archives Canada identifies historic sites. The Internet Archive supplies additional replay dates for the original URLs.",
+    "detail": "Five Library and Archives Canada collections, selected library copies and dated Internet Archive records. Many entries have a calendar link only. An archived address can still be active.",
     "cadence": "Monthly",
     "probes": [
       {
@@ -25,12 +33,12 @@
         "path": [
           "retrieved"
         ],
-        "label": "Source retrieved",
+        "label": "Library catalogues checked",
         "count_at": {
           "path": [
             "count"
           ],
-          "unit": "historic resources"
+          "unit": "catalogued addresses"
         }
       }
     ]
