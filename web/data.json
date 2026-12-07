@@ -1,5 +1,5 @@
 {
-  "retrieved": "2026-12-06",
+  "retrieved": "2026-12-07",
   "source": "https://webarchiveweb.bac-lac.canada.ca/",
   "count": 2553,
   "captures": 69,
@@ -37,7 +37,7 @@
           "url": "https://web.archive.org/web/20070102090412/http://cisti-icist.nrc-cnrc.gc.ca:80/"
         }
       },
-      "cdx_checked": "2026-11-19",
+      "cdx_checked": "2026-12-07",
       "response": {
         "label": "Check inconclusive",
         "code": 503
@@ -64,7 +64,7 @@
           "url": "https://web.archive.org/web/20120302133323/http://www.ncw.gc.ca/h.4m.2@-eng.jsp"
         }
       },
-      "cdx_checked": "2026-11-19",
+      "cdx_checked": "2026-12-07",
       "response": {
         "label": "Check inconclusive",
         "code": 503
@@ -341,7 +341,7 @@
           "url": "https://web.archive.org/web/20210505224347/https://epe.lac-bac.gc.ca/100/200/301/pco-bcp/commissions-ef/dussault1996-eng/dussault1996-eng.htm"
         }
       },
-      "cdx_checked": "2026-11-19",
+      "cdx_checked": "2026-12-07",
       "response": {
         "label": "Redirect response",
         "code": 302
@@ -368,7 +368,7 @@
           "url": "https://web.archive.org/web/20200114152953/http://epe.lac-bac.gc.ca/100/200/301/pco-bcp/commissions-ef/romanow2002-eng/romanow2002-eng.htm"
         }
       },
-      "cdx_checked": "2026-11-19",
+      "cdx_checked": "2026-12-07",
       "response": {
         "label": "Redirect response",
         "code": 302
@@ -407,7 +407,7 @@
           "url": "https://web.archive.org/web/20210611081721/https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/INDEX.HTM"
         }
       },
-      "cdx_checked": "2026-12-06",
+      "cdx_checked": "2026-12-07",
       "response": {
         "label": "Redirect response",
         "code": 302
@@ -718,9 +718,9 @@
       ["http://www.indianclaims.ca", "Indian Claims Commission | Commission des revendications des Indiens", "Indian Claims Commission", "English, French"],
       ["http://www.pgic-iogc.gc.ca/", "Indian Oil and Gas Canada | Pétrole et gaz des Indiens du Canada", "Indian Oil and Gas Canada", "English, French"],
       ["http://www.iap-pei.ca/", "Indian Residential School Adjudication Secretariat- Secrétariat d'adjudication des pensionnats indiens", "Indian Residential School Adjudication Secretariat", "English, French"],
-      ["https://www.sac-isc.gc.ca/", "Indigenous Services Canada | Services aux Autochtones Canada", "Indigenous Services Canada", "English, French"],
       ["https://www.canada.ca/en/indigenous-services-canada.html", "Indigenous Services Canada | Services aux Autochtones Canada", "Indigenous Services Canada", "English"],
       ["https://www.canada.ca/fr/services-autochtones-canada.html", "Indigenous Services Canada | Services aux Autochtones Canada", "Indigenous Services Canada", "French"],
+      ["https://www.sac-isc.gc.ca/", "Indigenous Services Canada | Services aux Autochtones Canada", "Indigenous Services Canada", "English, French"],
       ["https://www.canada.ca/en/indigenous-northern-affairs.html", "Indigenous and Northern Affairs Canada | Affaires autochtones et du Nord Canada", "Indigenous and Northern Affairs Canada", "English"],
       ["https://www.canada.ca/fr/affaires-autochtones-nord.html", "Indigenous and Northern Affairs Canada | Affaires autochtones et du Nord Canada", "Indigenous and Northern Affairs Canada", "French"],
       ["http://ito.ic.gc.ca", "Industrial Technologies Office | Office des technologies industrielles", "Industrial Technologies Office", "English, French"],
@@ -2794,9 +2794,9 @@
       ["http://blogs.u-paris10.fr/article/commission-de-verite-et-reconciliation-du-canada-faire-le-deuil-dun-genocide-culturel-3", "Commission de Vérité et Réconciliation du Canada : faire le deuil d’un génocide culturel", "", "French"],
       ["http://www.trc.ca/websites/trcinstitution/index.php?p=15", "Commission de vérité et réconciliation du Canada (Site archivé)", "", "French"],
       ["http://ici.radio-canada.ca/nouvelle/775253/commission-royale-peuples-autochtones-20-ans-plus-tard-conditions-de-vie", "Commission royale sur les peuples autochtones : 20 ans d'inaction", "", "French"],
+      ["http://www.servicecanada.gc.ca/eng/goc/cep/index.shtml", "Common Experience Payment", "", "English"],
       ["https://www.canada.ca/en/employment-social-development/services/aboriginal-common-experience-payment.html", "Common Experience Payment", "", "English"],
       ["http://www.aadnc-aandc.gc.ca/eng/1100100015594/1100100015595/", "Common Experience Payment", "", "English"],
-      ["http://www.servicecanada.gc.ca/eng/goc/cep/index.shtml", "Common Experience Payment", "", "English"],
       ["http://news.nationalpost.com/full-comment/conrad-black-canadas-treatment-of-aboriginals-was-shameful-but-it-was-not-genocide", "Conrad Black: Canada’s treatment of aboriginals was shameful, but it was not genocide", "", "English"],
       ["http://www.lapresse.ca/le-soleil/actualites/societe/201506/04/01-4875311-couillard-reconnait-le-genocide-culturel-des-peuples-autochtones.php", "Couillard reconnaît le «génocide culturel» des peuples autochtones", "", "French"],
       ["http://www.theglobeandmail.com/news/national/stories-of-residential-school-abuse-can-be-shredded-after-15-years-court/article29510463/", "Court ruling gives residential school survivors control over abuse testimony", "", "English"],
@@ -2893,8 +2893,8 @@
       ["http://www.theglobeandmail.com/news/national/ottawa-continues-to-fight-lawsuit-from-newfoundland-residential-school-survivors/article28140052/", "Ottawa still fighting lawsuit from Newfoundland residential-school survivors", "", "English"],
       ["http://www.nadleh.ca/our-people/our-history/", "Our People: Lejac Residential School", "", "English"],
       ["https://vimeo.com/27171085/", "Our Stories... Our Strength [Video]", "", "English"],
-      ["https://www.canada.ca/fr/emploi-developpement-social/services/autochtones-paiement-experience-commune.html", "Paiement d'expérience commune", "", "French"],
       ["http://www.aadnc-aandc.gc.ca/fra/1100100015594/1100100015595/", "Paiement d'expérience commune", "", "French"],
+      ["https://www.canada.ca/fr/emploi-developpement-social/services/autochtones-paiement-experience-commune.html", "Paiement d'expérience commune", "", "French"],
       ["http://ici.radio-canada.ca/nouvelle/600827/pensionnats-autochtones-deces-etude", "Pensionnats autochtones : 3000 enfants morts, selon une enquête", "", "French"],
       ["http://ici.radio-canada.ca/nouvelle/723612/commission-verite-reconciliation-autochtones-reactions", "Pensionnats autochtones : Stephen Harper parle d'« assimilation forcée »", "", "French"],
       ["http://ici.radio-canada.ca/nouvelle/723555/pensionnats-autochtones-nord-reactions", "Pensionnats autochtones : après les mots, l'action, demandent les Autochtones", "", "French"],
@@ -3012,13 +3012,13 @@
       ["http://ici.radio-canada.ca/nouvelle/755245/rapport-commission-verite-reconciliation-autochtones-pensionnats-morts", "« Honorer dignement la mémoire » de 3201 enfants morts dans les pensionnats autochtones", "", "French"],
       ["http://apihtawikosisan.com/", "âpihtawikosisân", "", "English"],
       ["http://news.nationalpost.com/news/canada/where-i-learned-to-fight-and-cheat-and-steal-six-nations-wants-to-save-longest-running-residential-school/", "‘Where I learned to fight and cheat and steal’: Six Nations wants to save longest-running residential school", "", "English"],
-      ["http://www.bac-lac.gc.ca/fra/decouvrez/patrimoine-autochtone/Pages/introduction.aspx", "None", "", ""],
-      ["https://www.theglobeandmail.com/canada/article-pope-visit-doctrine-of-discovery/", "None", "", ""],
-      ["https://www.politico.com/news/2022/07/23/pope-francis-canada-apology-residential-schools-00047528/", "None", "", ""],
       ["http://www.bac-lac.gc.ca/eng/discover/aboriginal-heritage/Pages/introduction.aspx", "None", "", ""],
+      ["http://www.bac-lac.gc.ca/fra/decouvrez/patrimoine-autochtone/Pages/introduction.aspx", "None", "", ""],
       ["https://www.youtube.com/channel/UC4AECV0v8KD6uM8opzCY7JQ/videos", "None", "", ""],
       ["https://www.youtube.com/channel/UCcFRinLkjAs5tzs1fFtZmXw/videos", "None", "", ""],
-      ["https://www.youtube.com/channel/UCvCJPSZLkMFQAEEnEIMqYtw/videos", "None", "", ""]
+      ["https://www.youtube.com/channel/UCvCJPSZLkMFQAEEnEIMqYtw/videos", "None", "", ""],
+      ["https://www.theglobeandmail.com/canada/article-pope-visit-doctrine-of-discovery/", "None", "", ""],
+      ["https://www.politico.com/news/2022/07/23/pope-francis-canada-apology-residential-schools-00047528/", "None", "", ""]
     ]
   }
 }
