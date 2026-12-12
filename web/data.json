@@ -1,5 +1,5 @@
 {
-  "retrieved": "2026-12-07",
+  "retrieved": "2026-12-12",
   "source": "https://webarchiveweb.bac-lac.canada.ca/",
   "count": 2553,
   "captures": 69,
@@ -37,10 +37,9 @@
           "url": "https://web.archive.org/web/20070102090412/http://cisti-icist.nrc-cnrc.gc.ca:80/"
         }
       },
-      "cdx_checked": "2026-12-07",
+      "cdx_checked": "2026-12-12",
       "response": {
-        "label": "Check inconclusive",
-        "code": 503
+        "label": "Check inconclusive"
       }
     },
     {
@@ -64,10 +63,9 @@
           "url": "https://web.archive.org/web/20120302133323/http://www.ncw.gc.ca/h.4m.2@-eng.jsp"
         }
       },
-      "cdx_checked": "2026-12-07",
+      "cdx_checked": "2026-12-12",
       "response": {
-        "label": "Check inconclusive",
-        "code": 503
+        "label": "Check inconclusive"
       }
     },
     {
@@ -95,10 +93,9 @@
           "url": "https://web.archive.org/web/20130107021742/http://www.aboriginalcanada.gc.ca:80/acp/site.nsf/eng/index.html"
         }
       },
-      "cdx_checked": "2026-11-19",
+      "cdx_checked": "2026-12-12",
       "response": {
-        "label": "Check inconclusive",
-        "code": 503
+        "label": "Check inconclusive"
       }
     },
     {
@@ -178,7 +175,7 @@
           "url": "https://web.archive.org/web/20130226163748/http://nrtee-trnee.ca/"
         }
       },
-      "cdx_checked": "2026-11-19",
+      "cdx_checked": "2026-12-12",
       "response": {
         "label": "Archive only"
       }
@@ -248,10 +245,9 @@
           "url": "https://web.archive.org/web/20130116004012/http://www.acdi-cida.gc.ca/home"
         }
       },
-      "cdx_checked": "2026-11-19",
+      "cdx_checked": "2026-12-12",
       "response": {
-        "label": "Check inconclusive",
-        "code": 503
+        "label": "Check inconclusive"
       }
     },
     {
@@ -315,7 +311,7 @@
           "url": "https://web.archive.org/web/20150102100531/http://www.cwb.ca:80/"
         }
       },
-      "cdx_checked": "2026-11-19",
+      "cdx_checked": "2026-12-12",
       "response": {
         "label": "Archive only"
       }
@@ -341,7 +337,7 @@
           "url": "https://web.archive.org/web/20210505224347/https://epe.lac-bac.gc.ca/100/200/301/pco-bcp/commissions-ef/dussault1996-eng/dussault1996-eng.htm"
         }
       },
-      "cdx_checked": "2026-12-07",
+      "cdx_checked": "2026-12-12",
       "response": {
         "label": "Redirect response",
         "code": 302
@@ -368,7 +364,7 @@
           "url": "https://web.archive.org/web/20200114152953/http://epe.lac-bac.gc.ca/100/200/301/pco-bcp/commissions-ef/romanow2002-eng/romanow2002-eng.htm"
         }
       },
-      "cdx_checked": "2026-12-07",
+      "cdx_checked": "2026-12-12",
       "response": {
         "label": "Redirect response",
         "code": 302
@@ -407,7 +403,7 @@
           "url": "https://web.archive.org/web/20210611081721/https://epe.lac-bac.gc.ca/100/206/301/pco-bcp/commissions/cohen/cohen_commission/LOCALHOS/EN/INDEX.HTM"
         }
       },
-      "cdx_checked": "2026-12-07",
+      "cdx_checked": "2026-12-12",
       "response": {
         "label": "Redirect response",
         "code": 302
@@ -562,9 +558,9 @@
       ["https://humanrights.ca/", "Canadian Museum for Human Rights | Musée canadien pour les droits de la personne", "Canadian Museum for Human Rights", "English"],
       ["https://droitsdelapersonne.ca/", "Canadian Museum for Human Rights | Musée canadien pour les droits de la personne", "Canadian Museum for Human Rights", "French"],
       ["http://www.civilization.ca", "Canadian Museum of Civilization | Musée canadien des civilisations", "Canadian Museum of Civilization Corporation", "English, French"],
-      ["http://www.museedelhistoire.ca", "Canadian Museum of History | Musée canadien de l'histoire", "Canadian Museum of History", "English, French"],
       ["http://www.historymuseum.ca/", "Canadian Museum of History | Musée canadien de l'histoire", "Canadian Museum of History", "English"],
       ["https://www.museedelhistoire.ca/", "Canadian Museum of History | Musée canadien de l'histoire", "Canadian Museum of History", "French"],
+      ["http://www.museedelhistoire.ca", "Canadian Museum of History | Musée canadien de l'histoire", "Canadian Museum of History", "English, French"],
       ["https://pier21.ca/", "Canadian Museum of Immigration at Pier 21 | Musée canadien de l’immigration du Quai 21", "Canadian Museum of Immigration at Pier 21", "English"],
       ["https://quai21.ca/", "Canadian Museum of Immigration at Pier 21 | Musée canadien de l’immigration du Quai 21", "Canadian Museum of Immigration at Pier 21", "French"],
       ["http://nature.ca/", "Canadian Museum of Nature | Musée canadien de la nature", "Canadian Museum of Nature", "English, French"],
@@ -718,9 +714,9 @@
       ["http://www.indianclaims.ca", "Indian Claims Commission | Commission des revendications des Indiens", "Indian Claims Commission", "English, French"],
       ["http://www.pgic-iogc.gc.ca/", "Indian Oil and Gas Canada | Pétrole et gaz des Indiens du Canada", "Indian Oil and Gas Canada", "English, French"],
       ["http://www.iap-pei.ca/", "Indian Residential School Adjudication Secretariat- Secrétariat d'adjudication des pensionnats indiens", "Indian Residential School Adjudication Secretariat", "English, French"],
+      ["https://www.sac-isc.gc.ca/", "Indigenous Services Canada | Services aux Autochtones Canada", "Indigenous Services Canada", "English, French"],
       ["https://www.canada.ca/en/indigenous-services-canada.html", "Indigenous Services Canada | Services aux Autochtones Canada", "Indigenous Services Canada", "English"],
       ["https://www.canada.ca/fr/services-autochtones-canada.html", "Indigenous Services Canada | Services aux Autochtones Canada", "Indigenous Services Canada", "French"],
-      ["https://www.sac-isc.gc.ca/", "Indigenous Services Canada | Services aux Autochtones Canada", "Indigenous Services Canada", "English, French"],
       ["https://www.canada.ca/en/indigenous-northern-affairs.html", "Indigenous and Northern Affairs Canada | Affaires autochtones et du Nord Canada", "Indigenous and Northern Affairs Canada", "English"],
       ["https://www.canada.ca/fr/affaires-autochtones-nord.html", "Indigenous and Northern Affairs Canada | Affaires autochtones et du Nord Canada", "Indigenous and Northern Affairs Canada", "French"],
       ["http://ito.ic.gc.ca", "Industrial Technologies Office | Office des technologies industrielles", "Industrial Technologies Office", "English, French"],
@@ -805,8 +801,8 @@
       ["https://www.commissionsgeologiques.ca/", "National Geological Surveys Committee (NGSC) | Comité national des commissions géologiques (CNCG)", "Natural Resources Canada", "French"],
       ["http://www.njc-cnm.gc.ca", "National Joint Council | Conseil national mixte", "National Joint Council", "English, French"],
       ["http://www.npb-cnlc.gc.ca", "National Parole Board | Commission nationale des libérations conditionnelles", "National Parole Board", "English, French"],
-      ["http://www.cnrc-nrc.gc.ca", "National Research Council Canada | Conseil national de recherches Canada", "National Research Council of Canada", "English, French"],
       ["https://nrc.canada.ca/en/", "National Research Council Canada | Conseil national de recherches Canada", "National Research Council of Canada", "English, French"],
+      ["http://www.cnrc-nrc.gc.ca", "National Research Council Canada | Conseil national de recherches Canada", "National Research Council of Canada", "English, French"],
       ["http://www.nss-snrs.gc.ca", "National Search and Rescue Secretariat | Secrétariat national Recherche et sauvetage", "National Search and Rescue Secretariat(NSS)", "English, French"],
       ["http://www.snrs-nss.gc.ca/", "National Search and Rescue Secretariat | Secrétariat national Recherche et sauvetage", "National Search and Rescue Secretariat(NSS)", "English, French"],
       ["https://nsicop-cpsnr.ca/index-en.html", "National Security and Intelligence Committee of Parliamentarians (NSICOP) | Le Comité des parlementaires sur la sécurité nationale et le renseignement", "Secretariat of the National Security and Intelligence Committee of Parliamentarians", "English, French"],
@@ -993,13 +989,13 @@
       ["https://www.canada.ca/fr/secretariat-conseil-tresor.html", "Treasury Board of Canada Secretariat | Secrétariat du Conseil du Trésor du Canada", "Treasury Board of Canada Secretariat", "French"],
       ["http://www.trc.ca/", "Truth and Reconciliation Commission of Canada (TRC) | Commission de vérité et réconciliation (CVR)", "Truth and Reconciliation Commission of Canada (TRC)", "English, French"],
       ["http://www.viarail.ca", "VIA Rail Canada Inc. | VIA Rail Canada inc.", "VIA Rail Canada Inc.", "English, French"],
-      ["http://www.vac-acc.gc.ca", "Veterans Affairs Canada | Anciens Combattants Canada", "Veterans Affairs Canada", "English, French"],
       ["https://www.veterans.gc.ca/", "Veterans Affairs Canada | Anciens Combattants Canada", "Veterans Affairs Canada", "English, French"],
+      ["http://www.vac-acc.gc.ca", "Veterans Affairs Canada | Anciens Combattants Canada", "Veterans Affairs Canada", "English, French"],
       ["http://ombudsman-veterans.gc.ca/", "Veterans Ombudsman | Ombudsman des vétérans", "Veterans Ombudsman, Office of the", "English, French"],
       ["http://www.vrab-tacra.gc.ca", "Veterans Review and Appeal Board (VRAB) | Tribunal des anciens combattants Canada (révision et appel)", "Veterans Review and Appeal Board Canada", "English, French"],
-      ["http://www.museevirtuel-virtualmuseum.ca", "Virtual Museum of Canada (VMC) | Musée virtuel du Canada (MVC)", "Canadian Museum of History", "English, French"],
       ["http://www.virtualmuseum.ca/", "Virtual Museum of Canada (VMC) | Musée virtuel du Canada (MVC)", "Canadian Museum of History", "English"],
       ["http://www.museevirtuel.ca/", "Virtual Museum of Canada (VMC) | Musée virtuel du Canada (MVC)", "Canadian Museum of History", "French"],
+      ["http://www.museevirtuel-virtualmuseum.ca", "Virtual Museum of Canada (VMC) | Musée virtuel du Canada (MVC)", "Canadian Museum of History", "English, French"],
       ["http://www.wd-deo.gc.ca", "Western Economic Diversification Canada | Diversification de l'économie de l'Ouest Canada", "Western Economic Diversification Canada", "English, French"],
       ["https://youth-jeunesse.service.canada.ca/", "Youth Digital Gateway | Passerelle numérique jeunesse", "Employment and Social Development Canada", "English, French"],
       ["https://www.canada.ca/en/youth.html", "Youth Secretariat | Secrétariat de la jeunesse", "Youth Secretariat", "English"],
@@ -2795,8 +2791,8 @@
       ["http://www.trc.ca/websites/trcinstitution/index.php?p=15", "Commission de vérité et réconciliation du Canada (Site archivé)", "", "French"],
       ["http://ici.radio-canada.ca/nouvelle/775253/commission-royale-peuples-autochtones-20-ans-plus-tard-conditions-de-vie", "Commission royale sur les peuples autochtones : 20 ans d'inaction", "", "French"],
       ["http://www.servicecanada.gc.ca/eng/goc/cep/index.shtml", "Common Experience Payment", "", "English"],
-      ["https://www.canada.ca/en/employment-social-development/services/aboriginal-common-experience-payment.html", "Common Experience Payment", "", "English"],
       ["http://www.aadnc-aandc.gc.ca/eng/1100100015594/1100100015595/", "Common Experience Payment", "", "English"],
+      ["https://www.canada.ca/en/employment-social-development/services/aboriginal-common-experience-payment.html", "Common Experience Payment", "", "English"],
       ["http://news.nationalpost.com/full-comment/conrad-black-canadas-treatment-of-aboriginals-was-shameful-but-it-was-not-genocide", "Conrad Black: Canada’s treatment of aboriginals was shameful, but it was not genocide", "", "English"],
       ["http://www.lapresse.ca/le-soleil/actualites/societe/201506/04/01-4875311-couillard-reconnait-le-genocide-culturel-des-peuples-autochtones.php", "Couillard reconnaît le «génocide culturel» des peuples autochtones", "", "French"],
       ["http://www.theglobeandmail.com/news/national/stories-of-residential-school-abuse-can-be-shredded-after-15-years-court/article29510463/", "Court ruling gives residential school survivors control over abuse testimony", "", "English"],
